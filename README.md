@@ -1,0 +1,2 @@
+Foram criadas três versões do projeto: a primeira em Java puro para linha de comando, depois uma interface web em HTML/JavaScript com modo dark, e por fim uma interface gráfica desktop em Java com Swing também em modo dark.
+Ao longo do processo foram corrigidos alguns erros comuns, como o nome do arquivo diferente do nome da classe, o operador :: escrito errado e o bug do getViewport() no método copyToClipboard().
